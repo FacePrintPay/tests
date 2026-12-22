@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/tests",
+  "stack": [
+    ".md(3)",
+    ".json(3)",
+    ".yml(3)",
+    ".html(3)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 tests | Constellation-25",
+  "file_count": 15,
+  "gh_pages_url": "https://faceprintpay.github.io/tests/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/llamacpp/docs/development/debugging-tests.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/llamacpp/tools/mtmd/tests/test-1-extracted.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/llamacpp/tools/server/tests/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/mtmd/tests/test-1-extracted.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/server/tests/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/stargate-dtest/upgrade_tests/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/flutter/dev/automated_tests/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/flutter/dev/automated_tests/flutter_test/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/flutter/dev/automated_tests/test_smoke_test/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/flutter/dev/forbidden_from_release_tests/README.md"
+  ],
+  "synced_at": "2026-12-21T21:25:53.381635"
+}
